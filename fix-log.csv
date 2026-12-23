@@ -1,0 +1,7 @@
+step,rows,fix
+spaces,2,"Removed spaces around values, such as ""Food """
+dates,67,"Read 05/08/2026 and 5 Aug 2026 as dates, day first"
+amounts,19,Removed Rs and thousands commas from amounts
+categories,41,"Fixed capitals and misspellings, such as FOOD and Fod"
+no amount,16,Dropped rows with a blank or N/A amount
+copies,4,Dropped exact copies of the same expense
